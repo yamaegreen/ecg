@@ -1,4 +1,4 @@
-# acme-client-quick
+# swot
 Get Let's Encrypt Cert In Five Minutes
 
 * It's a Quick and Dirty method, For security and detail guide please READ
@@ -17,7 +17,7 @@ yum install php-cli php-curl nginx
 
 ## put your domain name in domain.txt
 ```
-cd acme-client-quick
+cd swot
 echo "example.com" >> domain.txt
 echo "www.example.com" >> domain.txt
 ```

@@ -1,4 +1,4 @@
-# Commandline
+# fishstick
 Get Let's Encrypt Cert In Five Minutes
 
 * It's a Quick and Dirty method, For security and detail guide please READ
